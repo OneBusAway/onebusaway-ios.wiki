@@ -1,6 +1,3 @@
-| 🚧 This page is work in progress 🚧 |
-| -- |
-
 OBAKit contains prebuilt views for "onboarding" a user, located in the `OBAKit/Onboarding` folder. These are SwiftUI views that can be displayed standalone or as part of a navigation stack.
 
 # Example: OneBusAway.app
