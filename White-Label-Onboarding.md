@@ -1,9 +1,22 @@
 | 🚧 This page is work in progress 🚧 |
 | -- |
 
-OBAKit contains prebuilt views for "onboarding" a user. These views are located in the `OBAKit/Onboarding` folder. 
+OBAKit contains prebuilt views for "onboarding" a user, located in the `OBAKit/Onboarding` folder. These are SwiftUI views that can be displayed standalone or as part of a navigation stack.
 
-These are SwiftUI views that can be displayed standalone or as part of a navigation stack.
+# Example: OneBusAway.app
+``` mermaid
+sequenceDiagram
+  participant AppDelegate as -[AppDelegate applicationReloadRootInterface:]
+  AppDelegate-->+OnboardingNavigationController: needsToOnboard?
+  AppDelegate->>+OnboardingNavigationController: Present OnboardingNavigationController
+  OnboardingNavigationController->>+OnboardingView: Push One-Time Location Permission Page
+  OnboardingView->>-OnboardingNavigationController: dismiss()
+  OnboardingNavigationController->>+OnboardingView: Push Region Picker Page
+  OnboardingView->>-OnboardingNavigationController: dismiss()
+  OnboardingNavigationController->>-AppDelegate: Finish by calling OnboardingNavigationController.completion()
+  AppDelegate-->+AppDelegate: Present OBAClassicApplicationRootController
+
+``` 
 
 # Implementing onboarding
 ## 1. Create a custom Onboarding view
