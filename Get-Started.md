@@ -1,7 +1,7 @@
 | 🚧 This page is work in progress 🚧 |
 | -- |
 
-This page is intended for contributors to the OneBusAway iOS app. For white-label instructions, please refer to [WhiteLabel.md](https://github.com/OneBusAway/onebusaway-ios/blob/main/Tutorials/WhiteLabel.md).
+This page is intended for contributors to the OneBusAway iOS app. For white-label instructions, please refer to [[White Label]].
 
 # Architecture
 The iOS codebase is a white-label product, with a well-layered software architecture.
@@ -36,7 +36,7 @@ In general:
 - `OBAKitCore` is responsible for networking, data models and storage, location 
 services, and region management.
 
-Code in `OBAKitCore` and `OBAKit` should be written in a generic sense (i.e. agency-agnostic). For more information, please refer to [WhiteLabel.md](https://github.com/OneBusAway/onebusaway-ios/blob/main/Tutorials/WhiteLabel.md).
+Code in `OBAKitCore` and `OBAKit` should be written in a generic sense (i.e. agency-agnostic). For more information, please refer to [[White Label]].
 
 # Get Started
 ## Software Requirements
@@ -57,7 +57,7 @@ scripts/generate_project OneBusAway
 
 This creates an `OBAKit.xcodeproj` in the root project directory. Open it, Xcode will automatically download dependencies using the Swift Package Manager.
 
-For more information on how `scripts/generate_project` works, please refer to [WhiteLabel.md](https://github.com/OneBusAway/onebusaway-ios/blob/main/Tutorials/WhiteLabel.md).
+For more information on how `scripts/generate_project` works, please refer to [[White Label]].
 
 # Questions?
 Open a GitHub Issue with your question, we will do our best to help :)
