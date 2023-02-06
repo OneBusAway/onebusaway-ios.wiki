@@ -1,6 +1,6 @@
 # Welcome
 ## Public
-- [TestFlight]
+- [[TestFlight]]
 
 ## Engineering
 - [[Get Started]]
