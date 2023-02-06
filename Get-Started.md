@@ -1,6 +1,3 @@
-| 🚧 This page is work in progress 🚧 |
-| -- |
-
 This page is intended for contributors to the OneBusAway iOS app. For white-label instructions, please refer to [[White Label]].
 
 # Architecture
