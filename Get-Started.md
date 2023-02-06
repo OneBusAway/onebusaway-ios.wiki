@@ -57,7 +57,5 @@ scripts/generate_project OneBusAway
 
 This creates an `OBAKit.xcodeproj` in the root project directory. Open it, Xcode will automatically download dependencies using the Swift Package Manager.
 
-For more information on how `scripts/generate_project` works, please refer to [[White Label]].
-
 # Questions?
 Open a GitHub Issue with your question, we will do our best to help :)
