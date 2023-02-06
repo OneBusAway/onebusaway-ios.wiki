@@ -22,10 +22,16 @@ subgraph whitelabelapps ["📱 White-Labeled App"]
   style kiedybusapp fill:blue,color:white
 end
 
+subgraph extensions ["App Extensions"]
+  todayview[iOS Today View]
+end
+
+extensions --> business 
+
 userinterface --> business
 whitelabelapps --> userinterface 
 
-subgraph thirdparty ["📦 Third-party dependencies"]
+subgraph thirdparty ["📦 Third-Party Dependencies"]
   spm[Swift Package Manager]
   style spm fill:orange
 end
