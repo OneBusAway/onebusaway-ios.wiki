@@ -52,7 +52,7 @@ Code in `OBAKitCore` and `OBAKit` should be written in a generic sense (i.e. age
 - Ruby (already installed with macOS)
 
 ## Creating the Xcode Project
-OBAKit uses [XcodeGen](https://github.com/yonaskolb/XcodeGen) to create the `xcodeproj` project file. We include a helper script that creates OneBusAway app, using the following command:
+OBAKit uses [XcodeGen](https://github.com/yonaskolb/XcodeGen) to create the `xcodeproj` project file. From the root of your project, run the following command:
 
 ```
 scripts/generate_project OneBusAway
